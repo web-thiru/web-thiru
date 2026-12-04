@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://thiru-s.netlify.app">
+  <a href="https://thiru.pro">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=600&lines=Building+scalable+backends+with+Spring+Boot+%E2%98%95;Crafting+clean+UIs+with+React+%E2%9A%9B%EF%B8%8F;857%2B+LeetCode+problems+solved+%F0%9F%A7%A0;Learning+%3E+Sleeping+%F0%9F%98%B6%E2%80%8D%F0%9F%8C%AB%EF%B8%8F" alt="Typing SVG" />
   </a>
 </p>
