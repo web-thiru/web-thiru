@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://thiru.pro"><img src="https://img.shields.io/badge/Portfolio-thiru-7F00FF?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://thiru.pro"><img src="https://img.shields.io/badge/Portfolio-thiru--s.netlify.app-7F00FF?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
   <a href="https://leetcode.com/thiru-s"><img src="https://img.shields.io/badge/LeetCode-thiru--s-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://github.com/web-thiru"><img src="https://img.shields.io/badge/GitHub-web--thiru-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=web-thiru&style=for-the-badge&color=00C9FF&label=PROFILE+VIEWS" alt="Profile views" />
