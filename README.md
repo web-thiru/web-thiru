@@ -1,11 +1,11 @@
 <!-- ================= HEADER ================= -->
 <p align="center">
-  <img src="./assets/header.svg" alt="Thirumoorthy S — Software Engineer" width="100%" />
+  <img src="./assets/header.svg" alt="Thirumoorthy S — Software Engineer, Java &amp; Python, Full Stack Developer" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://thiru-s.netlify.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=600&lines=Building+scalable+backends+with+Spring+Boot+%E2%98%95;Crafting+clean+UIs+with+React+%E2%9A%9B%EF%B8%8F;857%2B+LeetCode+problems+solved+%F0%9F%A7%A0;Learning+%3E+Sleeping+%F0%9F%98%B6%E2%80%8D%F0%9F%8C%AB%EF%B8%8F" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=600&lines=Software+Engineer+%E2%80%A2+Java+%26+Python+%E2%98%95%F0%9F%90%8D;Full+Stack+Developer+%F0%9F%9A%80;Spring+Boot+%2B+React+end-to-end+%E2%9A%9B%EF%B8%8F;857%2B+LeetCode+problems+solved+%F0%9F%A7%A0;Learning+%3E+Sleeping+%F0%9F%98%B6%E2%80%8D%F0%9F%8C%AB%EF%B8%8F" alt="Typing SVG" />
   </a>
 </p>
 
@@ -23,16 +23,18 @@
 ```javascript
 const thiru = {
   name:       "Thirumoorthy S",
-  role:       "Software Engineer",
+  role:       ["Software Engineer", "Full Stack Developer"],
   location:   "Chennai, India 🇮🇳",
-  focus:      ["Java", "Spring Boot", "Hibernate", "React"],
+  languages:  ["Java", "Python"],
+  stack:      ["Spring Boot", "Hibernate", "React", "Node.js"],
   exploring:  ["AI Guardrails", "Logistics & Routing Systems"],
   strengths:  "Data Structures & Algorithms",
   motto:      "Learning > Sleeping",
 };
 ```
 
-- 💼 **Software Engineer** building reliable backend services with **Java & Spring Boot**
+- 💼 **Software Engineer** working with **Java & Python**
+- 🚀 **Full Stack Developer**: Spring Boot backends to React front-ends, end to end
 - 🧠 Strong in **DSA**: 857+ problems solved on LeetCode
 - 🤝 Community builder behind **[Tamil Nadu Tech Community](https://github.com/web-thiru/tamilnadu_tech_community)**, every TN tech meetup in one place
 - 🌐 Portfolio: **[thiru-s.netlify.app](https://thiru-s.netlify.app)**
